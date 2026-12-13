@@ -10,10 +10,10 @@ importers:
     dependencies:
       '@convex-dev/rate-limiter':
         specifier: 0.3.2
-        version: 0.3.2(convex@1.45.0(react@19.2.8))(react@19.2.8)
+        version: 0.3.2(convex@1.48.0(react@19.2.8))(react@19.2.8)
       convex:
-        specifier: 1.45.0
-        version: 1.45.0(react@19.2.8)
+        specifier: 1.48.0
+        version: 1.48.0(react@19.2.8)
       next:
         specifier: 16.4.3
         version: 16.4.3(@types/node@24.13.3)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
@@ -480,8 +480,8 @@ packages:
   color-name@1.1.4:
     resolution: {integrity: sha512-dOy+3AuW3a2wNbZHIuMZpTcgjGuLU/uBL/ubcZF9OXbDo8ff4O8yVp5Bf0efS8uEoYo5q4Fx7dY9OgQGXgAsQA==}
 
-  convex@1.45.0:
-    resolution: {integrity: sha512-AV3B56Ptu/14d76g3urBJ50dwpiZa6uJaLT84OWox5aCwZIJiuAamdjv3lLHDzs8vv5kC31anEZohhUe3qJ2bA==}
+  convex@1.48.0:
+    resolution: {integrity: sha512-M9jEgTvCN8ziP/VgQQUH+j0ijM7g+NmQd8tFlvETK8/HMC/aaqHZwcu4hBO30X5DV2VIyYK4mOoLQGIb1766ew==}
     engines: {node: '>=20.0.0', npm: '>=7.0.0'}
     hasBin: true
     peerDependencies:
@@ -590,8 +590,8 @@ packages:
     resolution: {integrity: sha512-g50586zr4bZmwFiTlflMu8E0bDTb5I5gertgwAKmsdUlTQIhZtunzUlD1WSzwcVWPoAVpsrA6vlfCD7oXvRwgg==}
     engines: {node: ^10 || ^12 || >=14}
 
-  prettier@3.9.6:
-    resolution: {integrity: sha512-OpN0zzVdiaiAhxpuuj5efpIS4sY9j7bY6uR5mnj5yPzGkdkjNKSJeUThPb60Jw29QuAZgA4o+/iB49kFiaBX6g==}
+  prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -704,9 +704,9 @@ packages:
 
 snapshots:
 
-  '@convex-dev/rate-limiter@0.3.2(convex@1.45.0(react@19.2.8))(react@19.2.8)':
+  '@convex-dev/rate-limiter@0.3.2(convex@1.48.0(react@19.2.8))(react@19.2.8)':
     dependencies:
-      convex: 1.45.0(react@19.2.8)
+      convex: 1.48.0(react@19.2.8)
     optionalDependencies:
       react: 19.2.8
 
@@ -972,10 +972,10 @@ snapshots:
 
   color-name@1.1.4: {}
 
-  convex@1.45.0(react@19.2.8):
+  convex@1.48.0(react@19.2.8):
     dependencies:
       esbuild: 0.27.0
-      prettier: 3.9.6
+      prettier: 3.10.2
       ws: 8.21.0
     optionalDependencies:
       react: 19.2.8
@@ -1085,7 +1085,7 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.2.2
 
-  prettier@3.9.6: {}
+  prettier@3.10.2: {}
 
   qrcode@1.5.4:
     dependencies:
